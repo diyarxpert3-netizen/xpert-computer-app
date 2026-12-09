@@ -1,4 +1,3 @@
-
 {
   "cli": {
     "version": ">= 16.0.0",
@@ -13,7 +12,17 @@
       "distribution": "internal"
     },
     "production": {
-      "autoIncrement": true
+      "autoIncrement": true,
+      "credentialsSource": "local",
+      "channel": "production",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://gtvtyqmpnccnwivjwgab.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_efSda60gz0ck_QD314MtTQ_dn48sUyf"
+      }
+    },
+    "ios-production": {
+      "extends": "production",
+      "credentialsSource": "remote"
     }
   },
   "submit": {
