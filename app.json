@@ -1,23 +1,49 @@
-
 {
   "expo": {
     "name": "Xpert Computer",
     "slug": "xpert-computer-app",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#080D18"
-    },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "de.xpertcomputer.app"
+      "bundleIdentifier": "de.xpertcomputer.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
-      "package": "de.xpertcomputer.app"
-    }
+      "package": "com.ridvanmobile.reparatur",
+      "versionCode": 29
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e58728e1-00b0-4f10-bdb7-32cbbb2c5c56"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/e58728e1-00b0-4f10-bdb7-32cbbb2c5c56"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#080D18"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "default"
+        }
+      ],
+      "expo-status-bar"
+    ]
   }
 }

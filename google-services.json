@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767103520595",
+    "project_id": "xpert-computer",
+    "storage_bucket": "xpert-computer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767103520595:android:ccf78faf5b2305a5665ba6",
+        "android_client_info": {
+          "package_name": "com.ridvanmobile.reparatur"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFE0dcbdqqb_F82lA8XbK37gsi590GEvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
